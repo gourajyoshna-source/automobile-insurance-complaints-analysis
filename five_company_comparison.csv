@@ -1,0 +1,36 @@
+NAIC,Company_Name,Filing_Year,Ranking,Ratio,Upheld_Complaints,Question_of_Fact_Complaints,Not_Upheld_Complaints,Total_Complaints,Premiums_Written
+19232,"Allstate Insurance Company",2009,119,0.1418,180,318,525,1023,1269.438
+19232,"Allstate Insurance Company",2010,130,0.1423,170,698,482,1350,1194.346
+19232,"Allstate Insurance Company",2011,121,0.0861,97,251,312,660,1127.180
+19232,"Allstate Insurance Company",2012,137,0.1107,116,203,297,616,1047.680
+19232,"Allstate Insurance Company",2013,126,0.0788,75,100,188,363,952.202
+19232,"Allstate Insurance Company",2014,116,0.0878,76,136,251,463,865.759
+19232,"Allstate Insurance Company",2015,115,0.0308,23,91,123,237,747.431
+10839,"Country-Wide Insurance Company",2009,145,0.3111,24,107,227,358,77.150
+10839,"Country-Wide Insurance Company",2010,152,0.3643,32,245,400,677,87.843
+10839,"Country-Wide Insurance Company",2011,151,0.4025,45,84,365,494,111.791
+10839,"Country-Wide Insurance Company",2012,158,0.5294,67,96,361,524,126.558
+10839,"Country-Wide Insurance Company",2013,160,0.8251,99,61,218,378,119.982
+10839,"Country-Wide Insurance Company",2014,149,0.5109,59,88,180,327,115.482
+10839,"Country-Wide Insurance Company",2015,143,0.1798,21,48,95,164,116.811
+35882,"GEICO General Insurance Company",2009,68,0.0122,15,211,222,448,1227.732
+35882,"GEICO General Insurance Company",2010,66,0.0156,20,180,238,438,1284.558
+35882,"GEICO General Insurance Company",2011,72,0.0107,15,189,226,430,1397.051
+35882,"GEICO General Insurance Company",2012,84,0.0076,12,184,258,454,1570.816
+35882,"GEICO General Insurance Company",2013,88,0.0103,18,204,269,491,1751.860
+35882,"GEICO General Insurance Company",2014,80,0.0228,43,255,333,631,1882.586
+35882,"GEICO General Insurance Company",2015,96,0.0109,24,209,270,503,2199.890
+23787,"Nationwide Mutual Insurance Company",2009,1,0.0000,0,17,38,55,140.474
+23787,"Nationwide Mutual Insurance Company",2010,63,0.0081,1,13,24,38,123.174
+23787,"Nationwide Mutual Insurance Company",2011,88,0.0359,4,7,14,25,111.289
+23787,"Nationwide Mutual Insurance Company",2012,99,0.0195,2,4,8,14,102.424
+23787,"Nationwide Mutual Insurance Company",2013,98,0.0209,2,3,14,19,95.876
+23787,"Nationwide Mutual Insurance Company",2014,74,0.0110,1,6,16,23,90.605
+23787,"Nationwide Mutual Insurance Company",2015,122,0.0372,3,5,8,16,80.644
+15024,"Preferred Mutual Insurance Company",2009,107,0.0948,5,9,23,37,52.749
+15024,"Preferred Mutual Insurance Company",2010,81,0.0362,2,9,12,23,55.206
+15024,"Preferred Mutual Insurance Company",2011,101,0.0531,3,12,7,22,56.518
+15024,"Preferred Mutual Insurance Company",2012,110,0.0338,2,4,11,17,59.157
+15024,"Preferred Mutual Insurance Company",2013,114,0.0485,3,22,12,37,61.879
+15024,"Preferred Mutual Insurance Company",2014,77,0.0160,1,15,9,25,62.514
+15024,"Preferred Mutual Insurance Company",2015,4,0.0000,0,3,2,5,62.505
