@@ -1,4 +1,4 @@
-# Automobile Insurance Complaints Analysis
+# Automobile Insurance Complaints Analysis .
 
 **New York State auto insurers, 2009–2015 · MySQL · Power BI**
 
